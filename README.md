@@ -119,4 +119,37 @@ First establish the common project structure and database design. Then implement
 
 Do not introduce unnecessary technologies such as React, REST APIs, Docker, Redis or microservices.
 
-Keep the project suitable for a college-level team project and make sure it can be demonstrated easily.
+Keep the project suitable for a college-level team project and make sure it can be demonstrated easily.                                                            Member 2 – Book Management
+Responsibilities:
+- Add new books.
+- View all books.
+- Update book details.
+- Delete books.
+- Search books by title, author and ISBN.
+- Display available book quantities.
+- Validate book information.
+Member 3 – Student Management
+Responsibilities:
+- Register new students.
+- View all students.
+- Update student details.
+- Delete student records.
+- Search students.
+- Display student borrowing information.
+Member 4 – Issue and Return Management
+Responsibilities:
+- Issue books to students.
+- Select books and students.
+- Automatically generate issue dates.
+- Set return due dates.
+- Return issued books.
+- Update available book quantities.
+- Identify overdue books.
+Member 5 – Reports and History
+Responsibilities:
+- Display complete issue history.
+- Display returned book history.
+- Display overdue book records.
+- Show student-wise borrowing history.
+- Create basic library statistics.
+- Implement date-based filtering.
