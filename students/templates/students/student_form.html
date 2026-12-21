@@ -1,0 +1,5 @@
+{% extends 'students/base.html' %}
+{% block content %}<section class="panel"><h1>{{ heading }}</h1><form method="post" id="student-form">{% csrf_token %}
+{% for field in form %}<div class="field">{{ field.label_tag }}{{ field }}{% if field.help_text %}<small>{{ field.help_text }}</small>{% endif %}{% for error in field.errors %}<div class="error">{{ error }}</div>{% endfor %}</div>{% endfor %}
+{% for error in form.non_field_errors %}<div class="error">{{ error }}</div>{% endfor %}
+<button type="submit">Save Student</button> <a class="btn secondary" href="{% url 'students:list' %}">Cancel</a></form></section>{% endblock %}
